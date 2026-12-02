@@ -1,0 +1,14 @@
+import random
+secret = random.randint(1, 10)
+for i in range(6):
+
+    guess = int(input("guess a number (1, 10):"))
+
+    if guess == secret:
+        print("Congratulations, you guessed correctly.")
+        break
+    else:
+        print("you guessed wrong")
+else:
+    print("Game Over!")
+    print("The secret number was: ", secret)
